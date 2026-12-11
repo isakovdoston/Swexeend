@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Where in the world?</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+  <header class="header">
+    <div class="container header-content">
+      <h1 class="logo">Where in the world?</h1>
+      <button id="theme-toggle" class="theme-btn">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="search-wrapper">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <!-- Поиск только для красоты -->
+        <input type="text" placeholder="Search for a country..." readonly>
+      </div>
+    </div>
+
+    <section id="countries-grid" class="countries-grid"></section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
